@@ -1,0 +1,15 @@
+# Miami Open Data Sets
+
+## Miami-Dade County
+
+- **Miami-Dade County Portal** [index](https://opendata.miamidade.gov/) 
+  - **311 Service Requests** [portal](https://opendata.miamidade.gov/dataset/miamidade-311-data/dj6j-qg5t)
+  - **Geographic Information System** (GIS) [portal](http://gis.mdc.opendata.arcgis.com/)
+  - **Employee Salaries** [portal](https://opendata.miamidade.gov/dataset/miamidade-employee-data/bvzk-tfzs)
+  - **Miami-Dade Building Permits** [portal](https://opendata.miamidade.gov/dataset/miamidade-permit-data/awsz-tanw)
+
+- Local Business Tax Receipts [GitHub](https://github.com/Code-for-Miami/Miami-2014-LBT-Receipts)
+
+## City of Miami
+
+- **City of Miami Portal** [index](http://lmgtdfy.usopendata.org/miamigov.com/)

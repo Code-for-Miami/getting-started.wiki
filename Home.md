@@ -1,3 +1,0 @@
-Contributing on GitHub
-Available Datasets
-Archived Projects

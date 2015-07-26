@@ -1,1 +1,1 @@
-Making Miami Better, Together.
+Making Miami better, together.

@@ -1,7 +1,7 @@
 # Miami Open Data Sets
 
 ## State of Florida
-- ** Florida Property Tax Data Portal [index](http://dor.myflorida.com/dor/property/resources/data.html)
+- **Florida Property Tax Data Portal** [index](http://dor.myflorida.com/dor/property/resources/data.html)
 
 ## Miami-Dade County
 

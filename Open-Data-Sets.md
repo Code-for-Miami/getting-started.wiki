@@ -1,11 +1,11 @@
 # Miami Open Data Sets
 
 ## State of Florida
-- **Florida Property Tax Data Portal** [index](http://dor.myflorida.com/dor/property/resources/data.html)
+- **Florida Property Tax Data Portal** [portal](http://dor.myflorida.com/dor/property/resources/data.html)
 
 ## Miami-Dade County
 
-- **Miami-Dade County Portal** [portal](https://opendata.miamidade.gov/) 
+- **Miami-Dade County Portal** [index](https://opendata.miamidade.gov/) 
   - **311 Service Requests** [portal](https://opendata.miamidade.gov/dataset/miamidade-311-data/dj6j-qg5t)
   - **Geographic Information System** (GIS) [portal](http://gis.mdc.opendata.arcgis.com/)
   - **Employee Salaries** [portal](https://opendata.miamidade.gov/dataset/miamidade-employee-data/bvzk-tfzs)

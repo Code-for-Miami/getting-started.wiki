@@ -2,6 +2,7 @@
 
 ## State of Florida
 - **Florida Property Tax Data Portal** [portal](http://dor.myflorida.com/dor/property/resources/data.html)
+- **Florida Housing Data Clearinghouse** [portal](http://flhousingdata.shimberg.ufl.edu)
 
 ## Miami-Dade County
 

@@ -11,9 +11,9 @@
   - **Geographic Information System** (GIS) [portal](http://gis.mdc.opendata.arcgis.com/)
   - **Employee Salaries** [portal](https://opendata.miamidade.gov/dataset/miamidade-employee-data/bvzk-tfzs)
   - **Miami-Dade Building Permits** [portal](https://opendata.miamidade.gov/dataset/miamidade-permit-data/awsz-tanw)
-  - **Miami-Dade Transit Feeds** [portal](http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf)
 
-- Local Business Tax Receipts [GitHub](https://github.com/Code-for-Miami/Miami-2014-LBT-Receipts)
+- **Miami-Dade Transit Feeds** [portal](http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf)
+- **Local Business Tax Receipts** [GitHub](https://github.com/Code-for-Miami/Miami-2014-LBT-Receipts)
 
 ## City of Miami
 

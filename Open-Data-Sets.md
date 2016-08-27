@@ -15,6 +15,8 @@
 - **Miami-Dade Transit Feeds** [portal](http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf)
 - **Local Business Tax Receipts** [GitHub](https://github.com/Code-for-Miami/Miami-2014-LBT-Receipts)
 
+- **Miami-Dade County Elections Candidate Financial Reporting** [database] (http://www.voterfocus.com/ws/mdccand/cand_srch.php)
+
 ## City of Miami
 
 - **City of Miami Portal** [index](http://lmgtdfy.usopendata.org/miamigov.com/)

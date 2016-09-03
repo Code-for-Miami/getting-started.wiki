@@ -17,6 +17,8 @@
 
 - **Miami-Dade County Elections Candidate Financial Reporting** [database] (http://www.voterfocus.com/ws/mdccand/cand_srch.php)
 
+- **South Florida Water Management District Data** [index] (http://www.sfwmd.gov/gisapps/sfwmdxwebdc/dataview.asp?)
+
 ## City of Miami
 
 - **City of Miami Portal** [index](http://lmgtdfy.usopendata.org/miamigov.com/)

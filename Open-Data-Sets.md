@@ -21,6 +21,7 @@
 - **South Florida Water Management District Data** [index] (http://www.sfwmd.gov/gisapps/sfwmdxwebdc/dataview.asp?)
 
 - **Miami-Dade Health Data** [index] (http://miamidade.floridahealth.gov/mdinstantatlasmaps/miami-dade-maps.html)
+- **MiamiMatters Health Data** [dashboard] (http://www.miamidadematters.org/index.php?module=indicators&controller=index&action=dashboard&alias=alldata)
 
 ## City of Miami
 
